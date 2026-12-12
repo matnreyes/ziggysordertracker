@@ -1,15 +1,15 @@
 :root {
-  --paper: #f6f1e7;
-  --card: #fffdf8;
-  --ink: #2b2420;
-  --ink-soft: #6f645b;
-  --line: #e6ddcc;
-  --accent: #d9622b;
-  --accent-soft: #fbe6d9;
+  --paper: #ffffff;
+  --card: #ffffff;
+  --ink: #1b1530;
+  --ink-soft: #5d5870;
+  --line: #e6e3ee;
+  --accent: #ff4f2e;
+  --accent-soft: #ffe6de;
   --green: #3f7d58;
   --radius: 14px;
-  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --sans: ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --sans: "Archivo", ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -40,7 +40,7 @@ a { color: inherit; }
   transform: rotate(-8deg);
 }
 .brand-name { font-family: var(--serif); font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
-.brand-name span { color: var(--ink-soft); font-weight: 400; font-style: italic; }
+.brand-name span { color: var(--ink-soft); font-weight: 500; }
 .nav { display: flex; gap: 18px; font-size: 14px; color: var(--ink-soft); }
 .nav a { text-decoration: none; }
 .nav a:hover { color: var(--ink); }
@@ -59,9 +59,9 @@ a { color: inherit; }
 
 /* Landing */
 .hero { padding: 56px 0 24px; }
-.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.eyebrow { font-size: 14px; color: var(--accent); font-weight: 700; }
 .hero h1 {
-  font-family: var(--serif); font-size: clamp(36px, 7vw, 60px);
+  font-family: var(--serif); font-weight: 800; font-size: clamp(36px, 7vw, 60px);
   line-height: 1.02; letter-spacing: -0.02em; margin: 12px 0 16px;
 }
 .hero p { font-size: 18px; color: var(--ink-soft); max-width: 520px; line-height: 1.5; margin: 0 0 28px; }
@@ -72,7 +72,7 @@ a { color: inherit; }
 
 /* Orders page */
 .page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
-.page-head h1 { font-family: var(--serif); font-size: 36px; letter-spacing: -0.02em; margin: 4px 0 0; }
+.page-head h1 { font-family: var(--serif); font-weight: 800; font-size: 36px; letter-spacing: -0.02em; margin: 4px 0 0; }
 .muted { color: var(--ink-soft); font-size: 14px; }
 
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 28px; }
@@ -99,7 +99,7 @@ a { color: inherit; }
 .variants { list-style: none; margin: 0; padding: 4px 18px 14px 76px; display: grid; gap: 6px; }
 .variant { display: flex; align-items: center; gap: 12px; font-size: 14px; }
 .variant-name { flex: 1; color: var(--ink-soft); }
-.bar { flex: 2; height: 8px; background: var(--paper); border-radius: 99px; overflow: hidden; }
+.bar { flex: 2; height: 8px; background: var(--accent-soft); border-radius: 99px; overflow: hidden; }
 .bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
 .count {
   min-width: 34px; text-align: center; padding: 3px 9px; border-radius: 99px;
