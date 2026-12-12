@@ -1,3 +1,11 @@
+import type { Metadata } from "next"
+import "./globals.css"
+
+export const metadata: Metadata = {
+    title: "Ziggy's Order Tracker",
+    description: "What to make next for open Etsy orders",
+}
+
 export default function DashboardLayout({
     children,
 }: {
@@ -6,7 +14,19 @@ export default function DashboardLayout({
     return (
         <html lang="en">
             <body>
-                <main>{children}</main>
+                <div className="shell">
+                    <header className="topbar">
+                        <a href="/" className="brand">
+                            <span className="brand-mark">Z</span>
+                            <span className="brand-name">Ziggy&apos;s <span>order tracker</span></span>
+                        </a>
+                        <nav className="nav">
+                            <a href="/orders">Open orders</a>
+                            <a href="https://www.etsy.com/your/orders/sold" target="_blank" rel="noreferrer">Etsy ↗</a>
+                        </nav>
+                    </header>
+                    <main>{children}</main>
+                </div>
             </body>
         </html>
     )
